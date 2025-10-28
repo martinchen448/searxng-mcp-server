@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "searxng": {
+      "command": "python",
+      "args": ["-m", "searxng_mcp_server"],
+      "env": {
+        "SEARXNG_BASE_URL": "https://searx.be",
+        "SEARXNG_VERIFY_SSL": "true"
+      }
+    }
+  }
+}
